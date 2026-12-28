@@ -2,8 +2,8 @@ Hi I'm Dan, AKA Dingus2763, or Idiot Tech
 
 I make random stuff when I feel like it
 
-My interests include Apple, vintage computers, indie games, Nintendo, Xbox, etc.
+My interests include Apple, vintage computers (yes that also means apple), indie games, Nintendo, Xbox, etc.
 
-I currently own a MacBook Neo and a MacBookPro7,1 which I'm listing despite the fact it doesn't matter
+I currently own a MacBook Neo, MacBookPro7,1, and iBook G3 Snow (800 MHz, Late 2002) which I'm all listing despite the fact it doesn't matter
 
 I know how to code in Applesoft BASIC (Apple ][) and a little bit of Python
